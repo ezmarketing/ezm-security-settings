@@ -2,7 +2,7 @@
 /**
  * Plugin Name: EZ Maintenance & Security Helper
  * Description: A tool to help identify disk space issues, hidden errors affecting your site, reporting features.
- * Version: 2.0.7
+ * Version: 2.0.8
  * Author: EZMarketing
  * Text Domain: ezm-security-settings
  */
@@ -11,7 +11,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'EZM_SECURITY_VERSION', '2.0.7' );
+define( 'EZM_SECURITY_VERSION', '2.0.8' );
 define( 'EZM_SECURITY_FILE', __FILE__ );
 define( 'EZM_SECURITY_PATH', plugin_dir_path( __FILE__ ) );
 define( 'EZM_SECURITY_URL', plugin_dir_url( __FILE__ ) );

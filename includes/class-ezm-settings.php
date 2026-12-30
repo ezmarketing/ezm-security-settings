@@ -42,6 +42,7 @@ class EZM_Settings {
 			'plugin_event_alerts'      => 1,
 			'urgent_security_alerts'   => 1,
 			'module_password_age'      => 1,
+			'restrict_rest_media'      => 1,
 			'unsubscribed'             => array(),
 		);
 	}
@@ -192,6 +193,7 @@ class EZM_Settings {
 		$clean['plugin_event_alerts']    = empty( $input['plugin_event_alerts'] ) ? 0 : 1;
 		$clean['urgent_security_alerts'] = empty( $input['urgent_security_alerts'] ) ? 0 : 1;
 		$clean['module_password_age']    = empty( $input['module_password_age'] ) ? 0 : 1;
+		$clean['restrict_rest_media']    = empty( $input['restrict_rest_media'] ) ? 0 : 1;
 
 		// Preserve unsubscribed list unless explicitly replaced.
 		$existing = self::all();

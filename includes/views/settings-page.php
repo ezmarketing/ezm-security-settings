@@ -117,6 +117,14 @@ settings_errors( 'ezm_settings' );
 				</td>
 			</tr>
 			<tr>
+				<th scope="row"><?php esc_html_e( 'REST API', 'ezm-security-settings' ); ?></th>
+				<td>
+					<label><input type="checkbox" name="ezm[restrict_rest_media]" value="1" <?php checked( ! empty( $s['restrict_rest_media'] ) ); ?> />
+					<?php esc_html_e( 'Hide the media list from visitors and customers', 'ezm-security-settings' ); ?></label>
+					<p class="description"><?php esc_html_e( 'Turn this off only if an app or outside service needs to read media without logging in. Direct links to files still work either way.', 'ezm-security-settings' ); ?></p>
+				</td>
+			</tr>
+			<tr>
 				<th scope="row"><?php esc_html_e( 'Modules', 'ezm-security-settings' ); ?></th>
 				<td>
 					<label><input type="checkbox" name="ezm[module_disk]" value="1" <?php checked( ! empty( $s['module_disk'] ) ); ?> /> <?php esc_html_e( 'Disk Space', 'ezm-security-settings' ); ?></label><br />
